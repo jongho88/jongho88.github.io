@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>jongho88 앱 모음</title>
+<meta name="description" content="책봄, StepBible — 직접 만든 작은 앱들을 모아 두었어요.">
+<meta name="theme-color" content="#FFFFFF">
+<meta property="og:type" content="website">
+<meta property="og:title" content="jongho88 앱 모음">
+<meta property="og:description" content="책봄, StepBible — 직접 만든 작은 앱들을 모아 두었어요.">
+<meta property="og:url" content="https://jongho88.github.io/">
+<link rel="icon" href="chaekbom-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@700&family=Gowun+Dodum&display=swap" rel="stylesheet">
+<style>
+  :root{--ink:#1E2320;--soft:#5C625D;--line:#E6E2DA;--green:#1F4D3A}
+  *{box-sizing:border-box}
+  body{margin:0;background:#fff;color:var(--ink);font:16px/1.6 'Gowun Dodum',-apple-system,'Apple SD Gothic Neo',sans-serif;-webkit-font-smoothing:antialiased}
+  main{max-width:560px;margin:0 auto;padding:calc(env(safe-area-inset-top) + 48px) 20px calc(env(safe-area-inset-bottom) + 48px)}
+  h1{font-family:'Gowun Batang',serif;font-size:30px;line-height:1.2;margin:0 0 6px;letter-spacing:-.02em}
+  .sub{color:var(--soft);margin:0 0 28px;padding-bottom:16px;border-bottom:1.5px solid var(--ink)}
+  .apps{display:flex;flex-direction:column;gap:12px;list-style:none;margin:0;padding:0}
+  .app{display:flex;align-items:center;gap:16px;padding:16px;border:1px solid var(--line);border-radius:16px;color:inherit;text-decoration:none;min-height:44px;transition:border-color .15s,transform .15s}
+  .app:hover{border-color:#C9C2B4}
+  .app:active{transform:scale(.99)}
+  .app:focus-visible{outline:3px solid #B08A4A;outline-offset:2px}
+  .app img{width:64px;height:64px;border-radius:15px;flex:none;box-shadow:0 1px 3px rgba(30,35,32,.15)}
+  .app b{display:block;font-family:'Gowun Batang',serif;font-size:20px;line-height:1.3}
+  .app span{display:block;color:var(--soft);font-size:14.5px;line-height:1.5;margin-top:2px}
+  .app i{margin-left:auto;color:#B3ACA0;font-style:normal;font-size:22px}
+  footer{margin-top:32px;color:#8C918D;font-size:13px;text-align:center}
+</style>
+</head>
+<body>
+<main>
+  <h1>jongho88 앱 모음</h1>
+  <p class="sub">직접 만든 작은 앱들이에요. 눌러서 열고, 아이폰에서는 공유 → 홈 화면에 추가로 설치할 수 있어요.</p>
+  <ul class="apps">
+    <li><a class="app" href="/chaekbom/">
+      <img src="chaekbom-icon.png" alt="">
+      <div><b>책봄</b><span>책을 읽고, 서평을 남기고, 읽은 책을 가꾸는 나만의 책장</span></div>
+      <i aria-hidden="true">›</i></a></li>
+    <li><a class="app" href="/bible/">
+      <img src="stepbible-icon.png" alt="">
+      <div><b>StepBible</b><span>한 걸음씩, 성경 전체의 흐름으로 — 개역한글 · 맥락보기 · 365일 시대순 읽기</span></div>
+      <i aria-hidden="true">›</i></a></li>
+  </ul>
+  <footer>jongho88.github.io</footer>
+</main>
+</body>
+</html>
